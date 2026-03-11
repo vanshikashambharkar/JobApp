@@ -1,0 +1,5 @@
+.similar-job-card {
+    flex: 1 1 45%;   /* two cards per row */
+    max-width: 430px;  
+    border-radius: 20px;
+}

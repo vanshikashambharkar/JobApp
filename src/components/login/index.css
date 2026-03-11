@@ -1,0 +1,126 @@
+.login-containar {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../../assets/Desk_LoginWallpaper.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/*---------------------- Form ------------------------ */
+.form-container {
+    height: 70%;
+    width: 50%;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-control {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    /* typed text */
+    caret-color: #ffffff;
+    /* blinking cursor */
+    border-radius: 8px;
+    padding: 12px 14px;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+    box-shadow: none;
+    outline: none;
+}
+
+/* ------------------ Login button -------------------------*/
+
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.custom-btn {
+    position: relative;
+    width: 160px;
+    height: 48px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* Bottom layer */
+.custom-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgb(214, 214, 202);
+    border-radius: 40px;
+    outline: 2px solid rgb(36, 38, 34);
+    transform: translateY(10px);
+    z-index: 0;
+}
+
+/* Top layer */
+.custom-btn .top {
+    position: relative;
+    height: 100%;
+    background: rgb(141, 141, 137);
+    border-radius: 40px;
+    outline: 2px solid rgb(36, 38, 34);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Poppins, sans-serif;
+    font-size: 20px;
+    color: rgb(36, 38, 34);
+    transition: transform 0.15s ease-out;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.top::before {
+    content: "";
+    width: 30px;
+    height: 120%;
+    background: rgba(0, 0, 0, 0.2);
+    transform: skewX(30deg);
+    transition: 0.3s;
+    position: absolute;
+    left: -30px;
+}
+
+/* shift this hover here from very bottom becoz, as the VS code read code from bottom to top, 
+When clicking on the button, it didn't funtion properly. i.e it didn't move down, only after clicking. */
+.custom-btn:hover .top {
+    transform: translateY(-2px);
+}
+
+.custom-btn:active .top {
+    transform: translateY(10px);
+}
+
+.custom-btn:active .top::before {
+    left: calc(100% + 30px);
+}
+
+/*-------------------------------------- For small device --------------------------------------*/
+@media (max-width: 768px) {
+
+    .form-container {
+    width: 80%;
+}
+}

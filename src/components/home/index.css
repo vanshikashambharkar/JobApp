@@ -1,0 +1,43 @@
+.home-page {
+    height: 100vh;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url(../../assets/home_wallpaper.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.home-content {
+    max-width: 500px;
+    margin-left: 60px;
+}
+
+.home-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    color: #eaeaea;
+}
+
+.find-btn {
+    display: inline-block;
+    width: auto; 
+    padding: 12px 30px;
+    background-color: #4f46e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.find-btn:hover {
+    background-color: #3730a3;
+}

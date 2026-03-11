@@ -1,0 +1,31 @@
+.my-jobcard{
+    list-style: none;
+    border-radius: 20px;
+    color: white;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.my-jobcard-upper{
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.comapany-logo{
+    width: 80px;
+}
+
+hr{
+    background-color: white;
+}
+
+/*-------------------------------------- For small device --------------------------------------*/
+@media (max-width: 768px) {
+  .my-jobcard {
+    padding: 16px;
+  }
+}

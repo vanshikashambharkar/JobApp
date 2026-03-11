@@ -1,0 +1,31 @@
+.my-profilecard{
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: white;
+}
+.profile-image{
+    width: 80px;
+}
+
+.empTypes, .salaryList {
+    list-style: none;
+    color: white;
+}
+
+/*-------------------------------------- For small device --------------------------------------*/
+
+@media (max-width: 768px) {
+  .my-profilecard {
+    text-align: center;
+  }
+
+  .profile-image {
+    margin: auto;
+    display: block;
+  }
+}

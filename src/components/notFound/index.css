@@ -1,0 +1,22 @@
+.not-Found{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../../assets/error_img.jpg);
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Goback-btn{
+    height: 220px;
+    width: 220px;
+    background-color: transparent;
+    color: black;
+    border: none;
+    border-radius: 120px;
+    font-size: 25px;
+    font-weight: 700;
+}
